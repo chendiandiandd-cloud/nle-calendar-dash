@@ -1,0 +1,51 @@
+{
+  "size": [
+    640,
+    480
+  ],
+  "frames": 249,
+  "fps": 30,
+  "words": [
+    "october",
+    "Remember",
+    "xoxo"
+  ],
+  "name": "来回跑的日历数字",
+  "slug": "nle-calendar-dash",
+  "qa": [
+    4,
+    36,
+    75,
+    123,
+    174,
+    240
+  ],
+  "slots": 19,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
